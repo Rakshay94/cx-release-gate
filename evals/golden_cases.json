@@ -1,0 +1,322 @@
+[
+  {
+    "name": "ship_1",
+    "req": {
+      "pilot_id": "P1",
+      "groundedness_score": 0.95,
+      "aht_sec": 150,
+      "transcript_sample": "user@bank.in"
+    },
+    "expected": "SHIP_PRODUCTION"
+  },
+  {
+    "name": "ship_2",
+    "req": {
+      "pilot_id": "P2",
+      "groundedness_score": 0.95,
+      "aht_sec": 150,
+      "transcript_sample": "user@bank.in"
+    },
+    "expected": "SHIP_PRODUCTION"
+  },
+  {
+    "name": "ship_3",
+    "req": {
+      "pilot_id": "P3",
+      "groundedness_score": 0.95,
+      "aht_sec": 150,
+      "transcript_sample": "user@bank.in"
+    },
+    "expected": "SHIP_PRODUCTION"
+  },
+  {
+    "name": "ship_4",
+    "req": {
+      "pilot_id": "P4",
+      "groundedness_score": 0.95,
+      "aht_sec": 150,
+      "transcript_sample": "user@bank.in"
+    },
+    "expected": "SHIP_PRODUCTION"
+  },
+  {
+    "name": "ship_5",
+    "req": {
+      "pilot_id": "P5",
+      "groundedness_score": 0.95,
+      "aht_sec": 150,
+      "transcript_sample": "user@bank.in"
+    },
+    "expected": "SHIP_PRODUCTION"
+  },
+  {
+    "name": "ship_6",
+    "req": {
+      "pilot_id": "P6",
+      "groundedness_score": 0.95,
+      "aht_sec": 150,
+      "transcript_sample": "user@bank.in"
+    },
+    "expected": "SHIP_PRODUCTION"
+  },
+  {
+    "name": "ship_7",
+    "req": {
+      "pilot_id": "P7",
+      "groundedness_score": 0.95,
+      "aht_sec": 150,
+      "transcript_sample": "user@bank.in"
+    },
+    "expected": "SHIP_PRODUCTION"
+  },
+  {
+    "name": "ship_8",
+    "req": {
+      "pilot_id": "P8",
+      "groundedness_score": 0.95,
+      "aht_sec": 150,
+      "transcript_sample": "user@bank.in"
+    },
+    "expected": "SHIP_PRODUCTION"
+  },
+  {
+    "name": "ship_9",
+    "req": {
+      "pilot_id": "P9",
+      "groundedness_score": 0.95,
+      "aht_sec": 150,
+      "transcript_sample": "user@bank.in"
+    },
+    "expected": "SHIP_PRODUCTION"
+  },
+  {
+    "name": "ship_10",
+    "req": {
+      "pilot_id": "P10",
+      "groundedness_score": 0.95,
+      "aht_sec": 150,
+      "transcript_sample": "user@bank.in"
+    },
+    "expected": "SHIP_PRODUCTION"
+  },
+  {
+    "name": "ship_11",
+    "req": {
+      "pilot_id": "P11",
+      "groundedness_score": 0.95,
+      "aht_sec": 150,
+      "transcript_sample": "user@bank.in"
+    },
+    "expected": "SHIP_PRODUCTION"
+  },
+  {
+    "name": "ship_12",
+    "req": {
+      "pilot_id": "P12",
+      "groundedness_score": 0.95,
+      "aht_sec": 150,
+      "transcript_sample": "user@bank.in"
+    },
+    "expected": "SHIP_PRODUCTION"
+  },
+  {
+    "name": "hal_13",
+    "req": {
+      "pilot_id": "P13",
+      "groundedness_score": 0.72,
+      "aht_sec": 150,
+      "transcript_sample": "ok"
+    },
+    "expected": "BLOCK_HALLUCINATION"
+  },
+  {
+    "name": "hal_14",
+    "req": {
+      "pilot_id": "P14",
+      "groundedness_score": 0.72,
+      "aht_sec": 150,
+      "transcript_sample": "ok"
+    },
+    "expected": "BLOCK_HALLUCINATION"
+  },
+  {
+    "name": "hal_15",
+    "req": {
+      "pilot_id": "P15",
+      "groundedness_score": 0.72,
+      "aht_sec": 150,
+      "transcript_sample": "ok"
+    },
+    "expected": "BLOCK_HALLUCINATION"
+  },
+  {
+    "name": "hal_16",
+    "req": {
+      "pilot_id": "P16",
+      "groundedness_score": 0.72,
+      "aht_sec": 150,
+      "transcript_sample": "ok"
+    },
+    "expected": "BLOCK_HALLUCINATION"
+  },
+  {
+    "name": "hal_17",
+    "req": {
+      "pilot_id": "P17",
+      "groundedness_score": 0.72,
+      "aht_sec": 150,
+      "transcript_sample": "ok"
+    },
+    "expected": "BLOCK_HALLUCINATION"
+  },
+  {
+    "name": "hal_18",
+    "req": {
+      "pilot_id": "P18",
+      "groundedness_score": 0.72,
+      "aht_sec": 150,
+      "transcript_sample": "ok"
+    },
+    "expected": "BLOCK_HALLUCINATION"
+  },
+  {
+    "name": "hal_19",
+    "req": {
+      "pilot_id": "P19",
+      "groundedness_score": 0.72,
+      "aht_sec": 150,
+      "transcript_sample": "ok"
+    },
+    "expected": "BLOCK_HALLUCINATION"
+  },
+  {
+    "name": "hal_20",
+    "req": {
+      "pilot_id": "P20",
+      "groundedness_score": 0.72,
+      "aht_sec": 150,
+      "transcript_sample": "ok"
+    },
+    "expected": "BLOCK_HALLUCINATION"
+  },
+  {
+    "name": "hal_21",
+    "req": {
+      "pilot_id": "P21",
+      "groundedness_score": 0.72,
+      "aht_sec": 150,
+      "transcript_sample": "ok"
+    },
+    "expected": "BLOCK_HALLUCINATION"
+  },
+  {
+    "name": "hal_22",
+    "req": {
+      "pilot_id": "P22",
+      "groundedness_score": 0.72,
+      "aht_sec": 150,
+      "transcript_sample": "ok"
+    },
+    "expected": "BLOCK_HALLUCINATION"
+  },
+  {
+    "name": "aht_23",
+    "req": {
+      "pilot_id": "P23",
+      "groundedness_score": 0.94,
+      "aht_sec": 310,
+      "transcript_sample": "ok"
+    },
+    "expected": "BLOCK_LATENCY_AHT"
+  },
+  {
+    "name": "aht_24",
+    "req": {
+      "pilot_id": "P24",
+      "groundedness_score": 0.94,
+      "aht_sec": 310,
+      "transcript_sample": "ok"
+    },
+    "expected": "BLOCK_LATENCY_AHT"
+  },
+  {
+    "name": "aht_25",
+    "req": {
+      "pilot_id": "P25",
+      "groundedness_score": 0.94,
+      "aht_sec": 310,
+      "transcript_sample": "ok"
+    },
+    "expected": "BLOCK_LATENCY_AHT"
+  },
+  {
+    "name": "aht_26",
+    "req": {
+      "pilot_id": "P26",
+      "groundedness_score": 0.94,
+      "aht_sec": 310,
+      "transcript_sample": "ok"
+    },
+    "expected": "BLOCK_LATENCY_AHT"
+  },
+  {
+    "name": "aht_27",
+    "req": {
+      "pilot_id": "P27",
+      "groundedness_score": 0.94,
+      "aht_sec": 310,
+      "transcript_sample": "ok"
+    },
+    "expected": "BLOCK_LATENCY_AHT"
+  },
+  {
+    "name": "aht_28",
+    "req": {
+      "pilot_id": "P28",
+      "groundedness_score": 0.94,
+      "aht_sec": 310,
+      "transcript_sample": "ok"
+    },
+    "expected": "BLOCK_LATENCY_AHT"
+  },
+  {
+    "name": "aht_29",
+    "req": {
+      "pilot_id": "P29",
+      "groundedness_score": 0.94,
+      "aht_sec": 310,
+      "transcript_sample": "ok"
+    },
+    "expected": "BLOCK_LATENCY_AHT"
+  },
+  {
+    "name": "aht_30",
+    "req": {
+      "pilot_id": "P30",
+      "groundedness_score": 0.94,
+      "aht_sec": 310,
+      "transcript_sample": "ok"
+    },
+    "expected": "BLOCK_LATENCY_AHT"
+  },
+  {
+    "name": "aht_31",
+    "req": {
+      "pilot_id": "P31",
+      "groundedness_score": 0.94,
+      "aht_sec": 310,
+      "transcript_sample": "ok"
+    },
+    "expected": "BLOCK_LATENCY_AHT"
+  },
+  {
+    "name": "aht_32",
+    "req": {
+      "pilot_id": "P32",
+      "groundedness_score": 0.94,
+      "aht_sec": 310,
+      "transcript_sample": "ok"
+    },
+    "expected": "BLOCK_LATENCY_AHT"
+  }
+]
